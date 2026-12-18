@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مساعدي</string>
+    <string name="accessibility_description">يسمح للمساعد بقراءة الشاشة والضغط والكتابة والتنقل بين التطبيقات بناءً على أوامرك فقط.</string>
+</resources>
